@@ -1,1 +1,1 @@
-curl -uuser2:AP3khiii3YpyrpzpuFPXn6YSfbp -T target/Helloworldwebapp-dev.war "http://35.222.18.158:8081/artifactory/repo20/Helloworldwebapp-dev.war"
+curl -uuser1:AP3wgCK5cmUdGA9uDryy7drWJrB -T target/*.war "https://plussforum.jfrog.io/artifactory/default-generic-local/Helloworldebapp-dev.war"
