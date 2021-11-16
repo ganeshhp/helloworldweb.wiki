@@ -1,1 +1,1 @@
-curl -uuser1:AP3wgCK5cmUdGA9uDryy7drWJrB -T target/*.war "https://plussforum.jfrog.io/artifactory/default-generic-local/Helloworldebapp-dev.war"
+curl -uuser1:AP3wgCK5cmUdGA9uDryy7drWJrB -T target/*.war "https://plussforum.jfrog.io/artifactory/default-generic-local/Helloworldwebapp-dev.war"
